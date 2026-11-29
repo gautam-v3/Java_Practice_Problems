@@ -11,7 +11,6 @@ class Leaders{
         for(int i=arr.length-2;i>0;i--){
             if(arr[i]>r){ans.add(arr[i]);
             r=arr[i];}
-
         }
         Collections.reverse(ans);
         for(int x:ans){
