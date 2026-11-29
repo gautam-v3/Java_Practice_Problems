@@ -1,0 +1,18 @@
+import java.util.*;
+class Booth{
+    public static void main(String[] args){
+        Scanner scan=new Scanner(System.in);
+        int a=scan.nextInt();
+        int b=scan.nextInt();
+        long result=0;
+        boolean negative=b<0;
+        Math.abs(b);
+        while(b>0){
+            if(b%2==1){result+=a;}
+            a=a+a;
+            b/=2;
+        }
+        System.out.print(negative?-result:result);
+
+    }
+}
